@@ -1,0 +1,40 @@
+1 student
+name : reshad
+age:  22
+cgpa: 3.86
+2 student
+name : tayef
+age:  22
+cgpa: 3.71
+3 student
+name : habib
+age:  22
+cgpa: 3.23
+4 student
+name : fahim
+age:  21
+cgpa: 3.21
+5 student
+name : sovon
+age:  22
+cgpa: 3.88
+6 student
+name : nishat
+age:  21
+cgpa: 3.89
+7 student
+name : sakib
+age:  23
+cgpa: 3.91
+8 student
+name : sanawar
+age:  21
+cgpa: 3.22
+9 student
+name : ayon
+age:  21
+cgpa: 3.92
+10 student
+name : samir
+age:  23
+cgpa: 3.98
